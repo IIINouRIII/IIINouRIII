@@ -33,6 +33,17 @@ the engine and on the product around it.
 
 ## Selected work
 
+### [STL Doctor](https://github.com/IIINouRIII/stl-doctor)
+
+Open source (MIT). A browser-only mesh report: drop an STL and get triangles,
+real size in millimetres, volume, separate shells, watertightness, open edges
+and non-manifold edges. No upload, no install, no account. One page, no
+dependencies, 19 tests for the parser and the geometry maths.
+
+`Vanilla JS` · `Canvas 2D` · `GitHub Pages`
+
+[Live app](https://iiinouriii.github.io/stl-doctor/) · [Repository](https://github.com/IIINouRIII/stl-doctor)
+
 ### [Dental STL Fixer Pro](https://github.com/IIINouRIII/dental-stl-fixer-pro)
 
 Open source (GPL-3.0). A dental STL analysis, repair and fusion tool. One file
