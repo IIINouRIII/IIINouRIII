@@ -11,20 +11,15 @@ CAD-ready mesh.
 
 `React` · `TypeScript` · `FastAPI` · `trimesh` · `manifold3d` · `Docker`
 
-**Modellguss-CAD** — native C++ CAD for removable partial denture frameworks.
-Private work in progress.
+Private C++ CAD work for dental laboratories, in progress.
 
 ## How I work
 
 - Geometry stays exact. I never smooth anatomy to make a mesh valid.
-- The mesh engine has tests, and the tests run before every release.
-- Local first: patient data stays on the machine.
+- The mesh engine has tests.
+- Self-hosted: patient data stays inside your own deployment.
 
 ## Toolbox
 
 C++ · Python · TypeScript · React · Vite · Tailwind CSS · Three.js ·
 FastAPI · SQLAlchemy · Docker · CMake · pytest
-
-## Contact
-
-Open an issue on any repository.
