@@ -1,9 +1,8 @@
+# NShik
+
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3200&pause=1400&amp;color=E6EDF3&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Dental+CAD+Developer;STL+Repair+%26+Fusion;Native+C%2B%2B+CAD+Tools;Dental-Safe+Mesh+Repair" />
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3200&amp;pause=1400&amp;color=0B1220&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Dental+CAD+Developer;STL+Repair+%26+Fusion;Native+C%2B%2B+CAD+Tools;Dental-Safe+Mesh+Repair" alt="Dental CAD developer: STL repair and fusion, native C++ CAD tools, dental-safe mesh repair" />
-</picture>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3200&amp;pause=1400&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Dental+CAD+Developer;STL+Repair+%26+Fusion;Native+C%2B%2B+CAD+Tools;Dental-Safe+Mesh+Repair" alt="Dental CAD developer: STL repair and fusion, native C++ CAD tools, dental-safe mesh repair" />
 
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-1E3A8A?style=flat-square)](https://github.com/IIINouRIII/dental-stl-fixer-pro/blob/main/LICENSE)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -76,7 +75,7 @@ public.
 
 <img width="480" alt="Contribution streak: current streak, longest streak and total contributions" src="https://streak-stats.demolab.com?user=IIINouRIII&theme=transparent&hide_border=true&disable_animations=true" />
 
-<img width="800" alt="Contribution activity graph for the last 31 days" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=IIINouRIII&theme=github-compact&hide_border=true&area=true" />
+<img width="480" alt="Contribution activity graph for the last 31 days" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=IIINouRIII&theme=github-compact&hide_border=true&area=true" />
 
 </div>
 
