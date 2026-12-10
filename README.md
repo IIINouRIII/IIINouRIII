@@ -27,7 +27,7 @@ the engine and on the product around it.
 - **CAD and geometry kernels** — boolean union, topology repair, native C++ where
   speed and memory matter.
 - **Product engineering** — React and Three.js inspection views, FastAPI
-  services, Docker deployments, tested pipelines.
+  services, Docker deployments, tests in the repository.
 - **Domain depth** — dental laboratory workflows: crowns, abutments, partial
   denture frameworks, dental-safe repair rules.
 
@@ -70,7 +70,7 @@ performance on real laboratory cases.
 | Area | Tools |
 | --- | --- |
 | Languages | C++, Python, TypeScript, SQL |
-| Mesh and geometry | trimesh, manifold3d, numpy, scipy, Open3D |
+| Mesh and geometry | trimesh, manifold3d, pymeshfix, numpy, scipy |
 | Backend | FastAPI, Pydantic, SQLAlchemy, SQLite, uvicorn |
 | Frontend | React, Vite, Tailwind CSS, Three.js |
 | Build and deploy | CMake, Docker, pytest, Render |
