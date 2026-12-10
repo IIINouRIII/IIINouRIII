@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NShik — Dental CAD developer</title>
+<meta name="description" content="Dental CAD developer. STL analysis, repair and fusion for dental laboratories. Native C++ and Python mesh engines." />
+<style>
+  :root {
+    --bg: #0b1220;
+    --panel: #111a2c;
+    --line: #1f2c45;
+    --text: #e6edf3;
+    --muted: #93a2b8;
+    --accent: #6ea8fe;
+    --accent-2: #7ee0c2;
+    --max: 980px;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f7f9fc;
+      --panel: #ffffff;
+      --line: #dde5f0;
+      --text: #0b1220;
+      --muted: #4c5a6e;
+      --accent: #1e50c8;
+      --accent-2: #0f7a63;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 Inter, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  /* animated grid backdrop */
+  .grid {
+    position: fixed; inset: 0; z-index: -1; opacity: .35;
+    background-image:
+      linear-gradient(to right, var(--line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--line) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(circle at 50% 0%, #000 0%, transparent 72%);
+    -webkit-mask-image: radial-gradient(circle at 50% 0%, #000 0%, transparent 72%);
+    animation: drift 40s linear infinite;
+  }
+  @keyframes drift { from { background-position: 0 0, 0 0; } to { background-position: 56px 56px, 56px 56px; } }
+
+  header { padding: 88px 0 56px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 13px; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--accent-2); border: 1px solid var(--line);
+    padding: 6px 12px; border-radius: 999px; background: var(--panel);
+  }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-2); animation: pulse 2.4s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .45; transform: scale(.85); } }
+
+  h1 { font-size: clamp(38px, 7vw, 66px); line-height: 1.05; letter-spacing: -.02em; margin: 22px 0 10px; }
+  h1 span { color: var(--accent); }
+  .lead { font-size: clamp(17px, 2.2vw, 20px); color: var(--muted); max-width: 62ch; margin: 0 0 28px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 600;
+    border: 1px solid var(--line); background: var(--panel); color: var(--text);
+    transition: transform .18s ease, border-color .18s ease;
+  }
+  .btn:hover { transform: translateY(-2px); border-color: var(--accent); text-decoration: none; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+  section { padding: 44px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 20px; font-weight: 600; }
+  h3 { font-size: 20px; margin: 0 0 8px; }
+  p { margin: 0 0 14px; }
+  .muted { color: var(--muted); }
+
+  .cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 22px;
+    transition: transform .2s ease, border-color .2s ease;
+  }
+  .card:hover { transform: translateY(-3px); border-color: var(--accent); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .tag { font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 3px 9px; }
+
+  ul.clean { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  ul.clean li { position: relative; padding-left: 22px; }
+  ul.clean li::before {
+    content: ""; position: absolute; left: 0; top: .55em; width: 8px; height: 8px;
+    border-radius: 2px; background: var(--accent); transform: rotate(45deg);
+  }
+
+  footer { padding: 40px 0 70px; color: var(--muted); font-size: 14px; }
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .grid, .dot { animation: none; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .btn, .card { transition: none; }
+  }
+</style>
+</head>
+<body>
+<div class="grid" aria-hidden="true"></div>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Dental CAD · STL repair &amp; fusion</span>
+    <h1>NShik<br><span>Dental CAD developer</span></h1>
+    <p class="lead">I build software for dental laboratories: STL analysis, repair and fusion, plus native C++ CAD tools. Geometry stays exact — anatomy is never smoothed.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/IIINouRIII/dental-stl-fixer-pro">Dental STL Fixer Pro</a>
+      <a class="btn" href="https://github.com/IIINouRIII">GitHub profile</a>
+    </div>
+  </header>
+
+  <section class="reveal">
+    <h2>Work</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Dental STL Fixer Pro</h3>
+        <p class="muted">STL analysis, repair and fusion. Detects every shell in a file, fuses the parts, repairs small holes and exports one CAD-ready mesh.</p>
+        <div class="tags">
+          <span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Three.js</span>
+          <span class="tag">FastAPI</span><span class="tag">trimesh</span><span class="tag">manifold3d</span>
+        </div>
+      </article>
+      <article class="card">
+        <h3>Native C++ CAD</h3>
+        <p class="muted">CAD for removable partial denture frameworks. Private work in progress, built for speed and exact geometry.</p>
+        <div class="tags"><span class="tag">C++</span><span class="tag">CMake</span><span class="tag">Mesh kernels</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2>How I work</h2>
+    <ul class="clean">
+      <li><strong>The anatomy is the requirement.</strong> A repair that moves a margin is a bug.</li>
+      <li><strong>Measure, then assert.</strong> Volume, shell count, edge manifoldness — every claim gets a test.</li>
+      <li><strong>Self-hosted by default.</strong> Patient data stays inside the laboratory's own deployment.</li>
+    </ul>
+  </section>
+
+  <section class="reveal">
+    <h2>Contact</h2>
+    <p>Questions, bug reports or CAD work: open an issue on <a href="https://github.com/IIINouRIII/dental-stl-fixer-pro/issues">Dental STL Fixer Pro</a>.</p>
+  </section>
+
+  <footer>
+    © <span id="y">2026</span> NShik · Built as a static page, no trackers.
+  </footer>
+</div>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  const items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }, { threshold: 0.15 });
+    items.forEach((el) => io.observe(el));
+  } else {
+    items.forEach((el) => el.classList.add('in'));
+  }
+</script>
+</body>
+</html>
