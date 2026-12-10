@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3200&amp;pause=1400&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Dental+CAD+Developer;STL+Repair+%26+Fusion;Native+C%2B%2B+CAD+Tools;Dental-Safe+Mesh+Repair" alt="Dental CAD developer: STL repair and fusion, native C++ CAD tools, dental-safe mesh repair" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3200&amp;pause=1400&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Geometry+Software+Engineer;Mesh+Repair+%26+Cad+Kernels;C%2B%2B+%C2%B7+Python+%C2%B7+TypeScript;Dental+CAD+Specialist" alt="Geometry software engineer: mesh repair and CAD kernels, C++, Python, TypeScript, dental CAD specialist" />
 
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-1E3A8A?style=flat-square)](https://github.com/IIINouRIII/dental-stl-fixer-pro/blob/main/LICENSE)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -11,47 +11,57 @@
 
 </div>
 
-I am a software developer for dental laboratories. My work sits where
-**digital dentistry meets geometry**: STL files that must be exact, meshes that
-must be watertight, and CAD data that a milling machine can trust. I build the
-tools that fix those files without touching the anatomy of a restoration.
+I build software where **3D geometry has to be exact**: mesh analysis and
+repair, boolean fusion, CAD data that a machine can trust, and the interfaces
+that make those tools usable by people who are not engineers.
 
-I write the mesh engine myself. Python and `trimesh` for analysis and repair,
-`manifold3d` for boolean fusion, native C++ for the parts where speed and
-memory matter. On top I build the interfaces: React, TypeScript and Three.js
-for inspection, FastAPI for the service layer, Docker for a clean deployment.
+**Dental CAD is my specialisation, not my whole background.** A tooth, a
+framework or a printed part — the hard problems are the same: broken meshes,
+open shells, close tolerances, and results that must be reproducible. I work on
+the engine and on the product around it.
 
-## Currently building
+## Focus
+
+- **Mesh processing** — analysis, repair, watertightness, shell separation,
+  measurement of real gaps in millimetres.
+- **CAD and geometry kernels** — boolean union, topology repair, native C++ where
+  speed and memory matter.
+- **Product engineering** — React and Three.js inspection views, FastAPI
+  services, Docker deployments, tested pipelines.
+- **Domain depth** — dental laboratory workflows: crowns, abutments, partial
+  denture frameworks, dental-safe repair rules.
+
+## Selected work
 
 ### [Dental STL Fixer Pro](https://github.com/IIINouRIII/dental-stl-fixer-pro)
 
-A dental STL analysis, repair and fusion tool. One STL can hide several
-disconnected bodies — a crown and its abutment in one file. The tool detects
-every shell, fuses the parts, repairs small holes, validates the result and
-exports one clean, CAD-ready mesh. Dental-safe means: geometry is repaired,
-anatomy is never smoothed.
+Open source (GPL-3.0). A dental STL analysis, repair and fusion tool. One file
+can hide several disconnected bodies — a crown and its abutment in one STL. The
+tool detects every shell, fuses the parts, repairs small holes, validates the
+result and exports one clean, CAD-ready mesh. Anatomy is never smoothed.
 
 `React` · `TypeScript` · `Tailwind CSS` · `Three.js` · `FastAPI` · `trimesh` ·
 `manifold3d` · `SQLite` · `Docker`
 
 [Repository](https://github.com/IIINouRIII/dental-stl-fixer-pro) · [Issues](https://github.com/IIINouRIII/dental-stl-fixer-pro/issues) · [Tests](https://github.com/IIINouRIII/dental-stl-fixer-pro/tree/main/tests)
 
-**Next on the roadmap:** a proper CI pipeline for the Python test suite, release
-artefacts for the Docker image, and a comparison view for before/after repair.
+**Roadmap:** CI for the Python test suite, release artefacts for the Docker
+image, before/after comparison view.
 
-### Private work
+### Native C++ CAD — private
 
-Native C++ CAD for removable partial denture frameworks. In progress, not
-public.
+CAD for removable partial denture frameworks. In progress, not public. It is
+where I work on kernel-level geometry: exact offsets, intersections, and
+performance on real laboratory cases.
 
 ## How I work
 
-- **The anatomy is the requirement.** A repair that moves a margin is a bug,
-  not a fix.
+- **The anatomy is the requirement.** A repair that moves a margin is a bug, not
+  a fix.
 - **Measure, then assert.** Every geometric claim gets a test: volume, shell
   count, edge manifoldness, the measured gap between two shells.
 - **Small surface, real errors.** Clear messages, the measured number in the
-  message, and a one-click fix where it exists.
+  message, a one-click fix where it exists.
 - **Self-hosted by default.** Patient data stays inside the deployment the
   laboratory controls.
 
@@ -90,7 +100,7 @@ public.
 
 - **Work and questions:** open an issue on
   [Dental STL Fixer Pro](https://github.com/IIINouRIII/dental-stl-fixer-pro/issues).
-- **Web:** [IIINouRIII.github.io](https://IIINouRIII.github.io)
+- **Web:** [IIINouRIII.github.io](https://iiinouriii.github.io)
 
-<sub>All measurements in this profile come from the repositories themselves.
-No private client data is shown.</sub>
+<sub>All measurements in this profile come from the repositories themselves. No
+private client data is shown.</sub>
