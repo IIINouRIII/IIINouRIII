@@ -133,6 +133,19 @@ browser checks.
 
 [Live app](https://iiinouriii.github.io/zone-check/) · [Repository](https://github.com/IIINouRIII/zone-check)
 
+### [Contrast Check](https://github.com/IIINouRIII/contrast-check)
+
+Open source (MIT). Does this text colour pass? Two colours in, and the page
+gives the WCAG ratio, the AA and AAA verdicts for normal and large text, and the
+nearest text colour that reaches your target. The maths — sRGB to linear light,
+the ratio, OKLab distance and a binary search for the fix — is C++ compiled to
+WebAssembly, with its own `pow`, `log2` and cube root. 42 native checks, 15 wasm
+checks and 35 browser checks.
+
+`C++` · `WebAssembly` · `GitHub Pages`
+
+[Live app](https://iiinouriii.github.io/contrast-check/) · [Repository](https://github.com/IIINouRIII/contrast-check)
+
 ### [Dental STL Fixer Pro](https://github.com/IIINouRIII/dental-stl-fixer-pro)
 
 Open source (GPL-3.0). A dental STL analysis, repair and fusion tool. One file
