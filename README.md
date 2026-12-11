@@ -232,6 +232,19 @@ performance on real laboratory cases.
 - Bug reports are welcome as issues. Include the STL size, the measured gap and
   the step where it failed.
 
+## Upstream fixes
+
+Open pull requests to other STL projects. Each one has a reproduction and a
+test:
+
+- [node-stl #40](https://github.com/johannesboyne/node-stl/pull/40) — format
+  detection for ASCII names with non-ASCII characters and binary files with
+  trailing bytes.
+- [JSCAD #1505](https://github.com/jscad/OpenJSCAD.org/pull/1505) — one geometry
+  per solid when reading a multi-solid ASCII STL.
+- [mesh-process #1](https://github.com/tinkerology/mesh-process/pull/1) — ASCII
+  STL files whose solid name is not ASCII.
+
 ## Contact
 
 - **Work and questions:** open an issue on
