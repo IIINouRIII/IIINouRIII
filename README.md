@@ -70,6 +70,18 @@ native checks, 7 wasm checks and 11 browser checks.
 
 [Live app](https://iiinouriii.github.io/fit-check/) · [Repository](https://github.com/IIINouRIII/fit-check)
 
+### [Unit Doctor](https://github.com/IIINouRIII/unit-doctor)
+
+Open source (MIT). An STL has no unit. Drop a file and the page shows the size,
+volume and surface area, guesses millimetres, micrometres, inches, centimetres
+or metres from the largest side, and writes the mesh back in millimetres with a
+recomputed normal per face. The core is C++ compiled to WebAssembly. 31 native
+checks, 8 wasm checks and 15 browser checks.
+
+`C++` · `WebAssembly` · `Canvas 2D` · `GitHub Pages`
+
+[Live app](https://iiinouriii.github.io/unit-doctor/) · [Repository](https://github.com/IIINouRIII/unit-doctor)
+
 ### [Dental STL Fixer Pro](https://github.com/IIINouRIII/dental-stl-fixer-pro)
 
 Open source (GPL-3.0). A dental STL analysis, repair and fusion tool. One file
