@@ -82,6 +82,18 @@ checks, 8 wasm checks and 15 browser checks.
 
 [Live app](https://iiinouriii.github.io/unit-doctor/) · [Repository](https://github.com/IIINouRIII/unit-doctor)
 
+### [Overhang Check](https://github.com/IIINouRIII/overhang-check)
+
+Open source (MIT). Which faces of an STL need support before a print. Every
+face gets an angle from the horizontal, the ones under your limit are painted
+red, and the page reports the share of the surface they cover. The core is C++
+compiled to WebAssembly, with no maths library inside. 19 native checks, 7 wasm
+checks and 12 browser checks.
+
+`C++` · `WebAssembly` · `Canvas 2D` · `GitHub Pages`
+
+[Live app](https://iiinouriii.github.io/overhang-check/) · [Repository](https://github.com/IIINouRIII/overhang-check)
+
 ### [Dental STL Fixer Pro](https://github.com/IIINouRIII/dental-stl-fixer-pro)
 
 Open source (GPL-3.0). A dental STL analysis, repair and fusion tool. One file
