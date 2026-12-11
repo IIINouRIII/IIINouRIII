@@ -38,11 +38,25 @@ the engine and on the product around it.
 Open source (MIT). A browser-only mesh report: drop an STL and get triangles,
 real size in millimetres, volume, separate shells, watertightness, open edges
 and non-manifold edges. No upload, no install, no account. One page, no
-dependencies, 19 tests for the parser and the geometry maths.
+dependencies, 21 browser checks and 9 Node checks for the parser, the geometry
+maths and the interface.
 
 `Vanilla JS` · `Canvas 2D` · `GitHub Pages`
 
 [Live app](https://iiinouriii.github.io/stl-doctor/) · [Repository](https://github.com/IIINouRIII/stl-doctor)
+
+### [Wall Check](https://github.com/IIINouRIII/wall-check)
+
+Open source (MIT). Wall thickness for an STL in the browser. At every sampled
+face a ray crosses the wall and the result becomes a colour map, next to the
+thinnest wall, the median and the share of the area under your limit. The core
+is C++ — parser, uniform grid, 3D DDA ray walk — compiled to WebAssembly
+without emscripten; the same source also builds a command line tool with JSON
+output. 13 native checks, 7 wasm checks and 12 browser checks.
+
+`C++` · `WebAssembly` · `Canvas 2D` · `GitHub Pages`
+
+[Live app](https://iiinouriii.github.io/wall-check/) · [Repository](https://github.com/IIINouRIII/wall-check)
 
 ### [Dental STL Fixer Pro](https://github.com/IIINouRIII/dental-stl-fixer-pro)
 
