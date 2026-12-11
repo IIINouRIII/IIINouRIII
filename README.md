@@ -146,6 +146,29 @@ checks and 35 browser checks.
 
 [Live app](https://iiinouriii.github.io/contrast-check/) · [Repository](https://github.com/IIINouRIII/contrast-check)
 
+### [Lock Check](https://github.com/IIINouRIII/lock-check)
+
+Open source (MIT). A page behind a password: the text is encrypted with
+AES-GCM 256 and PBKDF2-SHA-256 (310 000 rounds) in WebCrypto, and the download
+is one HTML file that holds only ciphertext. No server, no key to store, no
+build step — it runs on GitHub Pages. 8 Node checks and 19 browser checks,
+including a real generated page opened in an iframe.
+
+`WebCrypto` · `Vanilla JS` · `GitHub Pages`
+
+[Live app](https://iiinouriii.github.io/lock-check/) · [Repository](https://github.com/IIINouRIII/lock-check)
+
+### [Members](https://github.com/IIINouRIII/members)
+
+Open source (MIT). A static page with email and password sign-in: Supabase
+handles the account, the session survives a reload, and row-level rules keep
+each user's notes private. Until a project is connected the page shows a setup
+card instead of a broken form. 22 browser checks against a test double.
+
+`Supabase` · `Row-level security` · `Vanilla JS` · `GitHub Pages`
+
+[Live app](https://iiinouriii.github.io/members/) · [Repository](https://github.com/IIINouRIII/members)
+
 ### [Dental STL Fixer Pro](https://github.com/IIINouRIII/dental-stl-fixer-pro)
 
 Open source (GPL-3.0). A dental STL analysis, repair and fusion tool. One file
