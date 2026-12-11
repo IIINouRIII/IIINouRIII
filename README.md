@@ -94,6 +94,19 @@ checks and 12 browser checks.
 
 [Live app](https://iiinouriii.github.io/overhang-check/) · [Repository](https://github.com/IIINouRIII/overhang-check)
 
+### [Margin Check](https://github.com/IIINouRIII/margin-check)
+
+Open source (MIT). A margin line as a thin STL tube. Drop the point list that
+exocad writes as `.xyz`, or a 3Shape `.pts` cloud: the points are sorted by
+nearest neighbour when the file is a cloud, the loop is closed, a Catmull-Rom
+spline is swept with a round profile at the thickness you pick, and the tube
+comes out as a binary STL. The core is C++ compiled to WebAssembly, with no
+maths library inside. 24 native checks, 8 wasm checks and 19 browser checks.
+
+`C++` · `WebAssembly` · `Canvas 2D` · `GitHub Pages`
+
+[Live app](https://iiinouriii.github.io/margin-check/) · [Repository](https://github.com/IIINouRIII/margin-check)
+
 ### [Dental STL Fixer Pro](https://github.com/IIINouRIII/dental-stl-fixer-pro)
 
 Open source (GPL-3.0). A dental STL analysis, repair and fusion tool. One file
