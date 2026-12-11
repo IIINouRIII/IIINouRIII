@@ -107,6 +107,19 @@ maths library inside. 24 native checks, 8 wasm checks and 19 browser checks.
 
 [Live app](https://iiinouriii.github.io/margin-check/) · [Repository](https://github.com/IIINouRIII/margin-check)
 
+### [Tune Check](https://github.com/IIINouRIII/tune-check)
+
+Open source (MIT). A chromatic tuner in the browser. Play one note, or drop a
+WAV file, and the page shows the note, the cents from that note and the input
+level. The pitch detector is YIN in C++ compiled to WebAssembly, with its own
+`log2` and `sin` so the build links no maths library; an A4 setting of 440,
+442 or 415 Hz moves the note table. 33 native checks, 12 wasm checks and 21
+browser checks, plus three WAV samples.
+
+`C++` · `WebAssembly` · `Canvas 2D` · `GitHub Pages`
+
+[Live app](https://iiinouriii.github.io/tune-check/) · [Repository](https://github.com/IIINouRIII/tune-check)
+
 ### [Dental STL Fixer Pro](https://github.com/IIINouRIII/dental-stl-fixer-pro)
 
 Open source (GPL-3.0). A dental STL analysis, repair and fusion tool. One file
