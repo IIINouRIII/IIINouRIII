@@ -58,6 +58,18 @@ output. 13 native checks, 7 wasm checks and 12 browser checks.
 
 [Live app](https://iiinouriii.github.io/wall-check/) · [Repository](https://github.com/IIINouRIII/wall-check)
 
+### [Fit Check](https://github.com/IIINouRIII/fit-check)
+
+Open source (MIT). Two STLs and one question: do they fit? Every sampled face
+of part A is measured to the nearest point on part B, so the page reports the
+smallest gap, the median gap and the faces that touch or sit inside B. The
+closest point search runs in C++ on a uniform grid, compiled to WebAssembly. 20
+native checks, 7 wasm checks and 11 browser checks.
+
+`C++` · `WebAssembly` · `Canvas 2D` · `GitHub Pages`
+
+[Live app](https://iiinouriii.github.io/fit-check/) · [Repository](https://github.com/IIINouRIII/fit-check)
+
 ### [Dental STL Fixer Pro](https://github.com/IIINouRIII/dental-stl-fixer-pro)
 
 Open source (GPL-3.0). A dental STL analysis, repair and fusion tool. One file
