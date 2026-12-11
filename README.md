@@ -120,6 +120,19 @@ browser checks, plus three WAV samples.
 
 [Live app](https://iiinouriii.github.io/tune-check/) · [Repository](https://github.com/IIINouRIII/tune-check)
 
+### [Zone Check](https://github.com/IIINouRIII/zone-check)
+
+Open source (MIT). The hour that works for every city. Pick the cities and the
+working hours: the page shows every hour of the day in local time and marks the
+hour that fits the most people. Dates, offsets and three daylight rules (EU, US,
+Australia) are computed in C++ compiled to WebAssembly, with Howard Hinnant's
+day-number arithmetic and no library. 56 native checks, 15 wasm checks and 33
+browser checks.
+
+`C++` · `WebAssembly` · `GitHub Pages`
+
+[Live app](https://iiinouriii.github.io/zone-check/) · [Repository](https://github.com/IIINouRIII/zone-check)
+
 ### [Dental STL Fixer Pro](https://github.com/IIINouRIII/dental-stl-fixer-pro)
 
 Open source (GPL-3.0). A dental STL analysis, repair and fusion tool. One file
